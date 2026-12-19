@@ -1,0 +1,8 @@
+<resources>
+    <color name="primary">#6366F1</color>
+    <color name="bg">#0E0E12</color>
+    <color name="card">#1A1A20</color>
+    <color name="text">#F5F5F7</color>
+    <color name="sub">#96969E</color>
+    <color name="border">#2A2A32</color>
+</resources>
